@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "edition": "Fundamental Historical",
-  "updated_at_taipei": "2026-12-17T05:21:53.420726+08:00",
+  "updated_at_taipei": "2026-12-18T02:01:16.402008+08:00",
   "company_count": 2302,
   "sources": {
     "twse_company": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
